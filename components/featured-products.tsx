@@ -51,10 +51,10 @@ export function FeaturedProducts() {
     <section className="container py-16 md:py-24 lg:py-28 px-4 md:px-6 pl-[150px] md:pl-[150px] pr-[150px] md:pr-[150px] bg-gradient-to-b from-muted/30 via-background to-background">
       <div className="space-y-4 text-center mb-12 lg:mb-16">
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold bg-gradient-to-r from-foreground to-foreground/70 bg-clip-text text-transparent">
-          Featured Products
+          Sản Phẩm Nổi Bật
         </h2>
         <p className="text-muted-foreground text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-          Top-rated components chosen by our experts
+          Linh kiện được đánh giá cao nhất được chọn bởi các chuyên gia của chúng tôi
         </p>
       </div>
 
@@ -90,7 +90,7 @@ export function FeaturedProducts() {
                   <Star className="h-3.5 w-3.5 fill-accent text-accent" />
                   <span className="text-sm font-semibold">{product.rating}</span>
                 </div>
-                <span className="text-xs text-muted-foreground">({product.reviews} reviews)</span>
+                <span className="text-xs text-muted-foreground">({product.reviews} đánh giá)</span>
               </div>
 
               <div className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-accent to-primary bg-clip-text text-transparent pt-1">
@@ -101,7 +101,7 @@ export function FeaturedProducts() {
             <CardFooter className="p-5 pt-0">
               <Button className="w-full group/btn h-11 font-semibold shadow-md hover:shadow-lg transition-all duration-300">
                 <ShoppingCart className="mr-2 h-4 w-4 group-hover/btn:scale-110 transition-transform duration-300" />
-                Add to Cart
+                Thêm Vào Giỏ
               </Button>
             </CardFooter>
           </Card>
@@ -110,7 +110,7 @@ export function FeaturedProducts() {
 
       <div className="text-center mt-12 lg:mt-16">
         <Button size="lg" variant="outline" className="h-12 px-8 text-base font-semibold border-2 hover:bg-accent/10 transition-all duration-300">
-          View All Products
+          Xem Tất Cả Sản Phẩm
         </Button>
       </div>
     </section>

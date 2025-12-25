@@ -29,14 +29,14 @@ export interface BuildComponents {
 }
 
 const componentCategories = [
-  { id: "cpu", name: "Processor", icon: Cpu, required: true },
-  { id: "gpu", name: "Graphics Card", icon: Microchip, required: true },
-  { id: "motherboard", name: "Motherboard", icon: Wrench, required: true },
-  { id: "ram", name: "Memory (RAM)", icon: MemoryStick, required: true },
-  { id: "storage", name: "Storage", icon: HardDrive, required: true },
-  { id: "psu", name: "Power Supply", icon: Zap, required: true },
-  { id: "case", name: "Case", icon: Monitor, required: true },
-  { id: "cooling", name: "Cooling", icon: Fan, required: false },
+  { id: "cpu", name: "Bộ Vi Xử Lý", icon: Cpu, required: true },
+  { id: "gpu", name: "Card Đồ Họa", icon: Microchip, required: true },
+  { id: "motherboard", name: "Bo Mạch Chủ", icon: Wrench, required: true },
+  { id: "ram", name: "Bộ Nhớ (RAM)", icon: MemoryStick, required: true },
+  { id: "storage", name: "Ổ Cứng", icon: HardDrive, required: true },
+  { id: "psu", name: "Nguồn", icon: Zap, required: true },
+  { id: "case", name: "Thùng Máy", icon: Monitor, required: true },
+  { id: "cooling", name: "Tản Nhiệt", icon: Fan, required: false },
 ]
 
 export function PCBuilderConfigurator() {
@@ -73,15 +73,15 @@ export function PCBuilderConfigurator() {
     <div className="container py-8 pl-[150px] md:pl-[150px] pr-[150px] md:pr-[150px]">
       <div className="space-y-6 mb-8">
         <div>
-          <h1 className="text-4xl font-bold mb-2">PC Builder</h1>
-          <p className="text-muted-foreground text-lg">Configure your dream PC step by step</p>
+          <h1 className="text-4xl font-bold mb-2">Tạo PC</h1>
+          <p className="text-muted-foreground text-lg">Cấu hình PC mơ ước của bạn từng bước</p>
         </div>
 
         <Card className="border-accent/50">
           <CardContent className="p-6">
             <div className="flex items-center justify-between mb-2">
-              <span className="text-sm font-medium">Build Progress</span>
-              <span className="text-sm text-muted-foreground">{getCompletionPercentage()}% Complete</span>
+              <span className="text-sm font-medium">Tiến Độ Tạo PC</span>
+              <span className="text-sm text-muted-foreground">{getCompletionPercentage()}% Hoàn Thành</span>
             </div>
             <div className="w-full h-2 bg-secondary rounded-full overflow-hidden">
               <div
@@ -108,7 +108,7 @@ export function PCBuilderConfigurator() {
                       <CardTitle className="text-xl">{category.name}</CardTitle>
                       {category.required && (
                         <Badge variant="secondary" className="text-xs">
-                          Required
+                          Bắt Buộc
                         </Badge>
                       )}
                     </div>
@@ -131,7 +131,7 @@ export function PCBuilderConfigurator() {
                       </div>
                       <div className="flex gap-2">
                         <Button variant="outline" size="sm" onClick={() => setActiveCategory(category.id)}>
-                          Change
+                          Thay Đổi
                         </Button>
                         <Button
                           variant="ghost"
@@ -139,7 +139,7 @@ export function PCBuilderConfigurator() {
                           onClick={() => handleRemoveComponent(category.id)}
                           className="text-destructive"
                         >
-                          Remove
+                          Xóa
                         </Button>
                       </div>
                     </div>
@@ -149,7 +149,7 @@ export function PCBuilderConfigurator() {
                       className="w-full bg-transparent"
                       onClick={() => setActiveCategory(category.id)}
                     >
-                      Select {category.name}
+                      Chọn {category.name}
                     </Button>
                   )}
                 </CardContent>

@@ -13,45 +13,45 @@ export function Hero() {
           <div className="space-y-8 lg:space-y-10">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/30 text-accent-foreground text-sm font-medium backdrop-blur-sm shadow-sm animate-in fade-in slide-in-from-bottom-4 duration-700">
               <Cpu className="h-4 w-4" />
-              <span>Latest Gen Components Available</span>
+              <span>Linh Kiện Thế Hệ Mới Nhất</span>
             </div>
 
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.1] text-balance space-y-2 animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-150">
-              Build Your{" "}
+              Tạo{" "}
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-accent via-primary to-accent bg-[length:200%_auto] animate-gradient">
-                Dream PC
+                PC Mơ Ước
               </span>
             </h1>
 
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-xl animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300">
-              Premium components, expert guidance, and powerful configurator tools. Everything you need to create the
-              perfect custom PC.
+              Linh kiện cao cấp, hướng dẫn chuyên nghiệp và công cụ cấu hình mạnh mẽ. Mọi thứ bạn cần để tạo ra
+              chiếc PC tùy chỉnh hoàn hảo.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2 animate-in fade-in slide-in-from-bottom-10 duration-1000 delay-500">
               <Button size="lg" asChild className="group h-12 px-6 text-base font-semibold shadow-lg hover:shadow-xl transition-all duration-300">
                 <Link href="/pc-builder">
-                  Start Building
+                  Bắt Đầu Tạo
                   <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform duration-300" />
                 </Link>
               </Button>
               <Button size="lg" variant="outline" asChild className="h-12 px-6 text-base font-semibold border-2 hover:bg-accent/10 transition-all duration-300">
-                <Link href="/products">Browse Components</Link>
+                <Link href="/products">Xem Linh Kiện</Link>
               </Button>
             </div>
 
             <div className="flex gap-8 lg:gap-12 pt-6 animate-in fade-in slide-in-from-bottom-12 duration-1000 delay-700">
               <div className="space-y-1">
                 <div className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-accent to-primary bg-clip-text text-transparent">500+</div>
-                <div className="text-sm text-muted-foreground font-medium">Components</div>
+                <div className="text-sm text-muted-foreground font-medium">Linh Kiện</div>
               </div>
               <div className="space-y-1">
                 <div className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-accent to-primary bg-clip-text text-transparent">10K+</div>
-                <div className="text-sm text-muted-foreground font-medium">Builds</div>
+                <div className="text-sm text-muted-foreground font-medium">PC Đã Tạo</div>
               </div>
               <div className="space-y-1">
                 <div className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-accent to-primary bg-clip-text text-transparent">24/7</div>
-                <div className="text-sm text-muted-foreground font-medium">Support</div>
+                <div className="text-sm text-muted-foreground font-medium">Hỗ Trợ</div>
               </div>
             </div>
           </div>

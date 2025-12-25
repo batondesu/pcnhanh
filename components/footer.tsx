@@ -14,7 +14,7 @@ export function Footer() {
               </span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-xs">
-              Your trusted partner for premium PC components and custom builds.
+              Đối tác đáng tin cậy của bạn cho linh kiện PC cao cấp và PC tùy chỉnh.
             </p>
             <div className="flex gap-3 pt-2">
               <Link 
@@ -45,14 +45,14 @@ export function Footer() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="font-semibold text-base mb-5">Shop</h3>
+            <h3 className="font-semibold text-base mb-5">Cửa Hàng</h3>
             <ul className="space-y-3 text-sm">
               <li>
                 <Link 
                   href="/products" 
                   className="text-muted-foreground hover:text-accent transition-colors duration-200 inline-block hover:translate-x-1 transition-transform"
                 >
-                  All Products
+                  Tất Cả Sản Phẩm
                 </Link>
               </li>
               <li>
@@ -60,7 +60,7 @@ export function Footer() {
                   href="/products?category=processors"
                   className="text-muted-foreground hover:text-accent transition-colors duration-200 inline-block hover:translate-x-1 transition-transform"
                 >
-                  Processors
+                  Bộ Vi Xử Lý
                 </Link>
               </li>
               <li>
@@ -68,7 +68,7 @@ export function Footer() {
                   href="/products?category=graphics"
                   className="text-muted-foreground hover:text-accent transition-colors duration-200 inline-block hover:translate-x-1 transition-transform"
                 >
-                  Graphics Cards
+                  Card Đồ Họa
                 </Link>
               </li>
               <li>
@@ -76,21 +76,21 @@ export function Footer() {
                   href="/pc-builder" 
                   className="text-muted-foreground hover:text-accent transition-colors duration-200 inline-block hover:translate-x-1 transition-transform"
                 >
-                  PC Builder
+                  Tạo PC
                 </Link>
               </li>
             </ul>
           </div>
 
           <div className="space-y-4">
-            <h3 className="font-semibold text-base mb-5">Support</h3>
+            <h3 className="font-semibold text-base mb-5">Hỗ Trợ</h3>
             <ul className="space-y-3 text-sm">
               <li>
                 <Link 
                   href="/help" 
                   className="text-muted-foreground hover:text-accent transition-colors duration-200 inline-block hover:translate-x-1 transition-transform"
                 >
-                  Help Center
+                  Trung Tâm Trợ Giúp
                 </Link>
               </li>
               <li>
@@ -98,7 +98,7 @@ export function Footer() {
                   href="/contact" 
                   className="text-muted-foreground hover:text-accent transition-colors duration-200 inline-block hover:translate-x-1 transition-transform"
                 >
-                  Contact Us
+                  Liên Hệ
                 </Link>
               </li>
               <li>
@@ -106,7 +106,7 @@ export function Footer() {
                   href="/warranty" 
                   className="text-muted-foreground hover:text-accent transition-colors duration-200 inline-block hover:translate-x-1 transition-transform"
                 >
-                  Warranty Info
+                  Thông Tin Bảo Hành
                 </Link>
               </li>
               <li>
@@ -114,21 +114,21 @@ export function Footer() {
                   href="/returns" 
                   className="text-muted-foreground hover:text-accent transition-colors duration-200 inline-block hover:translate-x-1 transition-transform"
                 >
-                  Returns
+                  Đổi Trả
                 </Link>
               </li>
             </ul>
           </div>
 
           <div className="space-y-4">
-            <h3 className="font-semibold text-base mb-5">Company</h3>
+            <h3 className="font-semibold text-base mb-5">Công Ty</h3>
             <ul className="space-y-3 text-sm">
               <li>
                 <Link 
                   href="/about" 
                   className="text-muted-foreground hover:text-accent transition-colors duration-200 inline-block hover:translate-x-1 transition-transform"
                 >
-                  About Us
+                  Về Chúng Tôi
                 </Link>
               </li>
               <li>
@@ -136,7 +136,7 @@ export function Footer() {
                   href="/careers" 
                   className="text-muted-foreground hover:text-accent transition-colors duration-200 inline-block hover:translate-x-1 transition-transform"
                 >
-                  Careers
+                  Tuyển Dụng
                 </Link>
               </li>
               <li>
@@ -144,7 +144,7 @@ export function Footer() {
                   href="/privacy" 
                   className="text-muted-foreground hover:text-accent transition-colors duration-200 inline-block hover:translate-x-1 transition-transform"
                 >
-                  Privacy Policy
+                  Chính Sách Bảo Mật
                 </Link>
               </li>
               <li>
@@ -152,7 +152,7 @@ export function Footer() {
                   href="/terms" 
                   className="text-muted-foreground hover:text-accent transition-colors duration-200 inline-block hover:translate-x-1 transition-transform"
                 >
-                  Terms of Service
+                  Điều Khoản Dịch Vụ
                 </Link>
               </li>
             </ul>
@@ -161,7 +161,7 @@ export function Footer() {
 
         <div className="border-t border-border/40 mt-12 lg:mt-16 pt-8 lg:pt-10 text-center">
           <p className="text-sm text-muted-foreground">
-            &copy; 2025 TechForge. All rights reserved.
+            &copy; 2025 TechForge. Bảo lưu mọi quyền.
           </p>
         </div>
       </div>

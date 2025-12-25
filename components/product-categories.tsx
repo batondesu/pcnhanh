@@ -46,10 +46,10 @@ export function ProductCategories() {
     <section className="container py-16 md:py-24 lg:py-28 px-4 md:px-6 pl-[150px] md:pl-[150px] pr-[150px] md:pr-[150px]">
       <div className="space-y-4 text-center mb-12 lg:mb-16">
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold bg-gradient-to-r from-foreground to-foreground/70 bg-clip-text text-transparent">
-          Shop by Category
+          Mua Sắm Theo Danh Mục
         </h2>
         <p className="text-muted-foreground text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-          Explore our extensive selection of premium PC components
+          Khám phá bộ sưu tập linh kiện PC cao cấp của chúng tôi
         </p>
       </div>
 
@@ -68,7 +68,7 @@ export function ProductCategories() {
                     <category.icon className={`h-8 w-8 ${category.color} group-hover:scale-110 transition-transform duration-300`} />
                   </div>
                   <span className="text-sm font-medium text-muted-foreground bg-muted/50 px-2.5 py-1 rounded-full">
-                    {category.count} items
+                    {category.count} sản phẩm
                   </span>
                 </div>
               </CardHeader>

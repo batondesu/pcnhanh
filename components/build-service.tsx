@@ -5,23 +5,23 @@ import { Wrench, Package, Headphones, Shield } from "lucide-react"
 const services = [
   {
     icon: Wrench,
-    title: "Custom Building",
-    description: "Expert assembly with premium cable management",
+    title: "Lắp Đặt Tùy Chỉnh",
+    description: "Lắp ráp chuyên nghiệp với quản lý cáp cao cấp",
   },
   {
     icon: Package,
-    title: "Fast Shipping",
-    description: "Secure packaging and expedited delivery",
+    title: "Giao Hàng Nhanh",
+    description: "Đóng gói an toàn và giao hàng nhanh chóng",
   },
   {
     icon: Headphones,
-    title: "24/7 Support",
-    description: "Technical assistance whenever you need it",
+    title: "Hỗ Trợ 24/7",
+    description: "Hỗ trợ kỹ thuật bất cứ khi nào bạn cần",
   },
   {
     icon: Shield,
-    title: "Warranty",
-    description: "Comprehensive coverage on all components",
+    title: "Bảo Hành",
+    description: "Bảo hành toàn diện cho tất cả linh kiện",
   },
 ]
 
@@ -32,11 +32,11 @@ export function BuildService() {
         <div className="space-y-8">
           <div className="space-y-4">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight text-balance bg-gradient-to-r from-foreground to-foreground/70 bg-clip-text text-transparent">
-              Professional PC Building Service
+              Dịch Vụ Lắp Đặt PC Chuyên Nghiệp
             </h2>
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-xl">
-              Let our expert technicians assemble your dream PC. We ensure optimal performance, clean cable management,
-              and thorough testing before delivery.
+              Để các kỹ thuật viên chuyên nghiệp của chúng tôi lắp đặt PC mơ ước của bạn. Chúng tôi đảm bảo hiệu suất tối ưu, quản lý cáp gọn gàng,
+              và kiểm tra kỹ lưỡng trước khi giao hàng.
             </p>
           </div>
 
@@ -62,7 +62,7 @@ export function BuildService() {
           </div>
 
           <Button size="lg" className="mt-2 h-12 px-8 text-base font-semibold shadow-lg hover:shadow-xl transition-all duration-300">
-            Learn More About Our Services
+            Tìm Hiểu Thêm Về Dịch Vụ
           </Button>
         </div>
 

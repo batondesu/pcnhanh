@@ -20,25 +20,25 @@ export function Header() {
               href="/products" 
               className="px-4 py-2 rounded-md text-foreground/70 hover:text-foreground hover:bg-accent/10 transition-all duration-200 font-medium"
             >
-              Products
+              Sản Phẩm
             </Link>
             <Link 
               href="/pc-builder" 
               className="px-4 py-2 rounded-md text-foreground/70 hover:text-foreground hover:bg-accent/10 transition-all duration-200 font-medium"
             >
-              PC Builder
+              Tạo PC
             </Link>
             <Link 
               href="/services" 
               className="px-4 py-2 rounded-md text-foreground/70 hover:text-foreground hover:bg-accent/10 transition-all duration-200 font-medium"
             >
-              Services
+              Dịch Vụ
             </Link>
             <Link 
               href="/support" 
               className="px-4 py-2 rounded-md text-foreground/70 hover:text-foreground hover:bg-accent/10 transition-all duration-200 font-medium"
             >
-              Support
+              Hỗ Trợ
             </Link>
           </nav>
         </div>
@@ -49,7 +49,7 @@ export function Header() {
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground pointer-events-none" />
               <Input 
                 type="search" 
-                placeholder="Search components..." 
+                placeholder="Tìm kiếm linh kiện..." 
                 className="pl-10 pr-4 h-9 bg-muted/50 border-border/50 focus:bg-background focus:border-accent/50 transition-all duration-200" 
               />
             </div>
